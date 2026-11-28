@@ -1,0 +1,23 @@
+module tt_um_hust_apb_uart(
+    input wire [7:0] ui_in, output wire [7:0] uo_out,
+    input wire [7:0] uio_in, output wire [7:0] uio_out, uio_oe,
+    input wire ena, clk, rst_n
+);
+    wire psel, penable, pwrite, pready, pslverr;
+    wire [11:0] paddr;
+    wire [3:0] pstrb;
+    wire [31:0] pwdata, prdata;
+    spi2apb bridge(.clk(clk), .rst_n(rst_n), .spi_cs_n(ui_in[2]), .spi_sclk(ui_in[3]),
+        .spi_mosi(ui_in[4]), .spi_miso(uo_out[2]), .psel(psel), .penable(penable),
+        .pwrite(pwrite), .paddr(paddr), .pstrb(pstrb), .pwdata(pwdata),
+        .pready(pready), .pslverr(pslverr), .prdata(prdata));
+    apb_uart core(.pclk(clk), .presetn(rst_n), .psel(psel), .penable(penable),
+        .pwrite(pwrite), .paddr(paddr), .pstrb(pstrb), .pwdata(pwdata),
+        .pready(pready), .pslverr(pslverr), .prdata(prdata), .rx(ui_in[0]), .cts_n(ui_in[1]),
+        .tx(uo_out[0]), .rts_n(uo_out[1]), .tx_done(uo_out[3]), .rx_done(uo_out[4]),
+        .parity_err(uo_out[5]), .irq(uo_out[6]));
+    assign uo_out[7] = 0;
+    assign uio_out = 0;
+    assign uio_oe = 0;
+    wire unused = &{1'b0,ui_in[7:5],ena,uio_in};
+endmodule
