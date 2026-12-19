@@ -1,0 +1,21 @@
+<testsuites>
+  <testsuite name="Tiny Tapeout Prechecks">
+    <testcase name="Magic DRC" time="4.24" />
+    <testcase name="KLayout FEOL" time="5.52" />
+    <testcase name="KLayout BEOL" time="9.06" />
+    <testcase name="KLayout offgrid" time="2.8" />
+    <testcase name="KLayout pin label overlapping drawing" time="2.03" />
+    <testcase name="KLayout zero area" time="1.65" />
+    <testcase name="KLayout Checks" time="0.02" />
+    <testcase name="Pin check" time="0.03" />
+    <testcase name="Boundary check" time="0.02" />
+    <testcase name="Power pin check" time="0.0" />
+    <testcase name="Layer check" time="0.02" />
+    <testcase name="Cell name check" time="0.01" />
+    <testcase name="urpm/nwell check" time="2.0" />
+    <testcase name="hvtp/nwell check" time="2.01" />
+    <testcase name="lvtn/nwell check" time="1.55" />
+    <testcase name="Analog pin check" time="0.0" />
+    <testcase name="Verilog syntax check" time="6.9" />
+  </testsuite>
+</testsuites>

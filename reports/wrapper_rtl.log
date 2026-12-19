@@ -1,0 +1,24 @@
+rm -f results.xml
+mkdir -p sim_build/rtl
+/usr/bin/iverilog -o sim_build/rtl/sim.vvp -s tb -g2012 -I/mnt/d/DTK/EDABK/TKS_2025_3/APB_UART_G6/tinytapeout/test/../src -f sim_build/rtl/cmds.f  /mnt/d/DTK/EDABK/TKS_2025_3/APB_UART_G6/tinytapeout/test/../src/tt_um_hust_apb_uart.v /mnt/d/DTK/EDABK/TKS_2025_3/APB_UART_G6/tinytapeout/test/../src/spi2apb.v /mnt/d/DTK/EDABK/TKS_2025_3/APB_UART_G6/tinytapeout/test/../src/apb_uart.v /mnt/d/DTK/EDABK/TKS_2025_3/APB_UART_G6/tinytapeout/test/../src/baud_gen.v /mnt/d/DTK/EDABK/TKS_2025_3/APB_UART_G6/tinytapeout/test/../src/uart_tx.v /mnt/d/DTK/EDABK/TKS_2025_3/APB_UART_G6/tinytapeout/test/../src/uart_rx.v /mnt/d/DTK/EDABK/TKS_2025_3/APB_UART_G6/tinytapeout/test/tb.v
+rm -f results.xml
+COCOTB_TEST_MODULES=test COCOTB_TESTCASE=  COCOTB_TOPLEVEL=tb TOPLEVEL_LANG=verilog       \
+	 /usr/bin/vvp -m /root/uart-tools/lib/python3.12/site-packages/cocotb/libs/libcocotbvpi_icarus.so   sim_build/rtl/sim.vvp -fst   
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:242  in gpi_load_users                  Loaded entry library: '/usr/lib/libpython3.12.so.1.0'
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:233  in gpi_load_users                  Running entry func 'initialize' from loaded library '/root/uart-tools/lib/python3.12/site-packages/cocotb/simulator.cpython-312-x86_64-linux-musl.so'
+     -.--ns INFO     pygpi                              ..ib/pygpi/embed.cpp:114  in initialize                      Using Python 3.12.16 interpreter at /root/uart-tools/bin/python3
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:74   in gpi_print_registered_impl       GPI: VPI support registered
+     0.00ns INFO     cocotb.initialize                  Seeding Python random module with 1795545450
+     0.00ns INFO     cocotb.initialize                  Initialized cocotb v2.1.0 from /root/uart-tools/lib/python3.12/site-packages/cocotb
+     0.00ns INFO     cocotb.initialize                  Running on Icarus Verilog version 12.0 (stable)
+     0.00ns INFO     cocotb.regression                  Running tests
+     0.00ns INFO     cocotb.regression                  running test.uart_over_spi (1/1)
+509800.00ns INFO     cocotb.regression                  test.uart_over_spi passed
+509800.00ns INFO     cocotb.regression                  **************************************************************************************
+                                                        ** TEST                          STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                        **************************************************************************************
+                                                        ** test.uart_over_spi             PASS      509800.00           0.25    2012844.07  **
+                                                        **************************************************************************************
+                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0             509800.00           0.25    2009792.71  **
+                                                        **************************************************************************************
+FST info: dumpfile tb.fst opened for output.

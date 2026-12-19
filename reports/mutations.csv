@@ -1,0 +1,9 @@
+spec,fault,result,first_failing_team_test
+4.3,drop fractional carry,detected,T12
+4.5,leave RX flags set after read,detected,T12
+5.1,ignore TXDATA byte strobe,detected,T09
+5.2,accept invalid address,detected,T02
+6.1,invert transmitted parity,detected,T13
+6.2,ignore first bad stop in two-stop frame,detected,T16
+6.4,advertise ready with unread data,detected,T13
+7,disconnect TX interrupt,detected,T07

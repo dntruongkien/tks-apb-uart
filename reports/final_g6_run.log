@@ -1,0 +1,56 @@
+verilator_bin OK
+yosys OK
+vlog OK
+vlog OK
+vsim OK
+vcover OK
+vlog OK
+vlog OK
+vsim OK
+P1.1 PASS
+P1.2 PASS
+P1.3 PASS
+P2.1 PASS
+P2.2 PASS
+P2.3 PASS
+P3.1 PASS
+P3.2 PASS
+P3.3 PASS
+P3.4 PASS
+P4.1 PASS
+P4.2 PASS
+P4.3 PASS
+P4.4 PASS
+P4.5 PASS
+P5.1 PASS
+P5.2 PASS
+P6.1 PASS
+P6.2 PASS
+P7.1 PASS
+P1.1 PASS
+P1.2 PASS
+P1.3 PASS
+P2.1 PASS
+P2.2 PASS
+P2.3 PASS
+P3.1 PASS
+P3.2 PASS
+P3.3 PASS
+P3.4 PASS
+P4.1 PASS
+P4.2 PASS
+P4.3 PASS
+P4.4 PASS
+P4.5 PASS
+P5.1 PASS
+P5.2 PASS
+P6.1 PASS
+P6.2 PASS
+P7.1 PASS
+eqy OK
+wsl OK
+wsl OK
+ss_100C_1v60 setup, hold (ns): 26.5604 0.6907
+tt_025C_1v80 setup, hold (ns): 28.9579 0.3514
+ff_n40C_1v95 setup, hold (ns): 30.0206 0.1444
+PASS course public tests, supplemental regression, synthesis, LEC and pre-layout STA

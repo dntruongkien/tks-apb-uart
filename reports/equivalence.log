@@ -1,0 +1,171 @@
+EQY  7:30:05 [reports/lec] read_gold: starting process "yosys -ql reports/lec/gold.log reports/lec/gold.ys"
+EQY  7:30:05 [reports/lec] read_gold: finished (returncode=0)
+EQY  7:30:05 [reports/lec] read_gate: starting process "yosys -ql reports/lec/gate.log reports/lec/gate.ys"
+EQY  7:30:06 [reports/lec] read_gate: finished (returncode=0)
+EQY  7:30:06 [reports/lec] combine: starting process "yosys -ql reports/lec/combine.log reports/lec/combine.ys"
+EQY  7:30:06 [reports/lec] combine: finished (returncode=0)
+EQY  7:30:06 [reports/lec] partition: starting process "cd reports/lec& yosys -ql partition.log partition.ys"
+EQY  7:30:07 [reports/lec] partition: finished (returncode=0)
+EQY  7:30:07 [reports/lec] Warning: Partition apb_uart.prdata.0 contains 1 unused gate inputs.
+EQY  7:30:07 [reports/lec] Warning: Partition apb_uart.pslverr contains 3 unused gate inputs.
+EQY  7:30:07 [reports/lec] run: starting process "make -j4 -C reports/lec -f strategies.mk"
+EQY  7:30:07 [reports/lec] run: make: Entering directory '/d/DTK/EDABK/TKS_2025_3/APB_UART_G6/reports/lec'
+EQY  7:30:07 [reports/lec] run: Running strategy 'induct' on 'apb_uart.baud'..
+EQY  7:30:07 [reports/lec] run: Running strategy 'induct' on 'apb_uart.baud_unit.count'..
+EQY  7:30:07 [reports/lec] run: Running strategy 'induct' on 'apb_uart.baud_unit.fraction'..
+EQY  7:30:07 [reports/lec] run: Running strategy 'induct' on 'apb_uart.cfg'..
+EQY  7:30:08 [reports/lec] run: Proved equivalence of partition 'apb_uart.cfg' using strategy 'induct'
+EQY  7:30:08 [reports/lec] run: Proved equivalence of partition 'apb_uart.baud' using strategy 'induct'
+EQY  7:30:08 [reports/lec] run: Proved equivalence of partition 'apb_uart.baud_unit.count' using strategy 'induct'
+EQY  7:30:08 [reports/lec] run: Proved equivalence of partition 'apb_uart.baud_unit.fraction' using strategy 'induct'
+EQY  7:30:08 [reports/lec] run: Running strategy 'induct' on 'apb_uart.cts_meta'..
+EQY  7:30:08 [reports/lec] run: Running strategy 'induct' on 'apb_uart.frame_err'..
+EQY  7:30:08 [reports/lec] run: Running strategy 'induct' on 'apb_uart.cts_sync'..
+EQY  7:30:08 [reports/lec] run: Running strategy 'induct' on 'apb_uart.ier'..
+EQY  7:30:08 [reports/lec] run: Proved equivalence of partition 'apb_uart.cts_meta' using strategy 'induct'
+EQY  7:30:08 [reports/lec] run: Running strategy 'induct' on 'apb_uart.irq'..
+EQY  7:30:08 [reports/lec] run: Proved equivalence of partition 'apb_uart.cts_sync' using strategy 'induct'
+EQY  7:30:08 [reports/lec] run: Proved equivalence of partition 'apb_uart.ier' using strategy 'induct'
+EQY  7:30:08 [reports/lec] run: Running strategy 'induct' on 'apb_uart.overrun'..
+EQY  7:30:08 [reports/lec] run: Running strategy 'induct' on 'apb_uart.parity_err'..
+EQY  7:30:08 [reports/lec] run: Proved equivalence of partition 'apb_uart.frame_err' using strategy 'induct'
+EQY  7:30:08 [reports/lec] run: Running strategy 'induct' on 'apb_uart.prdata.0'..
+EQY  7:30:08 [reports/lec] run: Proved equivalence of partition 'apb_uart.irq' using strategy 'induct'
+EQY  7:30:08 [reports/lec] run: Running strategy 'induct' on 'apb_uart.prdata.16'..
+EQY  7:30:08 [reports/lec] run: Proved equivalence of partition 'apb_uart.overrun' using strategy 'induct'
+EQY  7:30:08 [reports/lec] run: Proved equivalence of partition 'apb_uart.parity_err' using strategy 'induct'
+EQY  7:30:08 [reports/lec] run: Running strategy 'induct' on 'apb_uart.prdata.17'..
+EQY  7:30:08 [reports/lec] run: Running strategy 'induct' on 'apb_uart.prdata.18'..
+EQY  7:30:08 [reports/lec] run: Proved equivalence of partition 'apb_uart.prdata.16' using strategy 'induct'
+EQY  7:30:08 [reports/lec] run: Running strategy 'induct' on 'apb_uart.prdata.19'..
+EQY  7:30:08 [reports/lec] run: Proved equivalence of partition 'apb_uart.prdata.0' using strategy 'induct'
+EQY  7:30:08 [reports/lec] run: Running strategy 'induct' on 'apb_uart.prdata.20'..
+EQY  7:30:08 [reports/lec] run: Proved equivalence of partition 'apb_uart.prdata.17' using strategy 'induct'
+EQY  7:30:08 [reports/lec] run: Proved equivalence of partition 'apb_uart.prdata.18' using strategy 'induct'
+EQY  7:30:08 [reports/lec] run: Running strategy 'induct' on 'apb_uart.prdata.21'..
+EQY  7:30:08 [reports/lec] run: Running strategy 'induct' on 'apb_uart.prdata.22'..
+EQY  7:30:09 [reports/lec] run: Proved equivalence of partition 'apb_uart.prdata.19' using strategy 'induct'
+EQY  7:30:09 [reports/lec] run: Running strategy 'induct' on 'apb_uart.prdata.23'..
+EQY  7:30:09 [reports/lec] run: Proved equivalence of partition 'apb_uart.prdata.20' using strategy 'induct'
+EQY  7:30:09 [reports/lec] run: Running strategy 'induct' on 'apb_uart.prdata.24'..
+EQY  7:30:09 [reports/lec] run: Proved equivalence of partition 'apb_uart.prdata.21' using strategy 'induct'
+EQY  7:30:09 [reports/lec] run: Proved equivalence of partition 'apb_uart.prdata.22' using strategy 'induct'
+EQY  7:30:09 [reports/lec] run: Running strategy 'induct' on 'apb_uart.prdata.25'..
+EQY  7:30:09 [reports/lec] run: Running strategy 'induct' on 'apb_uart.prdata.26'..
+EQY  7:30:09 [reports/lec] run: Proved equivalence of partition 'apb_uart.prdata.23' using strategy 'induct'
+EQY  7:30:09 [reports/lec] run: Running strategy 'induct' on 'apb_uart.prdata.27'..
+EQY  7:30:09 [reports/lec] run: Proved equivalence of partition 'apb_uart.prdata.24' using strategy 'induct'
+EQY  7:30:09 [reports/lec] run: Running strategy 'induct' on 'apb_uart.prdata.28'..
+EQY  7:30:09 [reports/lec] run: Proved equivalence of partition 'apb_uart.prdata.25' using strategy 'induct'
+EQY  7:30:09 [reports/lec] run: Proved equivalence of partition 'apb_uart.prdata.26' using strategy 'induct'
+EQY  7:30:09 [reports/lec] run: Running strategy 'induct' on 'apb_uart.prdata.29'..
+EQY  7:30:09 [reports/lec] run: Running strategy 'induct' on 'apb_uart.prdata.30'..
+EQY  7:30:09 [reports/lec] run: Proved equivalence of partition 'apb_uart.prdata.27' using strategy 'induct'
+EQY  7:30:09 [reports/lec] run: Running strategy 'induct' on 'apb_uart.prdata.31'..
+EQY  7:30:09 [reports/lec] run: Proved equivalence of partition 'apb_uart.prdata.28' using strategy 'induct'
+EQY  7:30:09 [reports/lec] run: Running strategy 'induct' on 'apb_uart.pready'..
+EQY  7:30:09 [reports/lec] run: Proved equivalence of partition 'apb_uart.prdata.30' using strategy 'induct'
+EQY  7:30:09 [reports/lec] run: Proved equivalence of partition 'apb_uart.prdata.29' using strategy 'induct'
+EQY  7:30:09 [reports/lec] run: Running strategy 'induct' on 'apb_uart.pslverr'..
+EQY  7:30:09 [reports/lec] run: Running strategy 'induct' on 'apb_uart.receiver.countdown'..
+EQY  7:30:09 [reports/lec] run: Proved equivalence of partition 'apb_uart.prdata.31' using strategy 'induct'
+EQY  7:30:09 [reports/lec] run: Running strategy 'induct' on 'apb_uart.receiver.data'..
+EQY  7:30:09 [reports/lec] run: Proved equivalence of partition 'apb_uart.pready' using strategy 'induct'
+EQY  7:30:09 [reports/lec] run: Running strategy 'induct' on 'apb_uart.receiver.first_stop_bad'..
+EQY  7:30:09 [reports/lec] run: Proved equivalence of partition 'apb_uart.pslverr' using strategy 'induct'
+EQY  7:30:09 [reports/lec] run: Running strategy 'induct' on 'apb_uart.receiver.index'..
+EQY  7:30:09 [reports/lec] run: Proved equivalence of partition 'apb_uart.receiver.countdown' using strategy 'induct'
+EQY  7:30:09 [reports/lec] run: Running strategy 'induct' on 'apb_uart.receiver.parity_bad'..
+EQY  7:30:09 [reports/lec] run: Proved equivalence of partition 'apb_uart.receiver.data' using strategy 'induct'
+EQY  7:30:09 [reports/lec] run: Proved equivalence of partition 'apb_uart.receiver.first_stop_bad' using strategy 'induct'
+EQY  7:30:10 [reports/lec] run: Running strategy 'induct' on 'apb_uart.receiver.parity_sum'..
+EQY  7:30:10 [reports/lec] run: Running strategy 'induct' on 'apb_uart.receiver.previous'..
+EQY  7:30:10 [reports/lec] run: Proved equivalence of partition 'apb_uart.receiver.index' using strategy 'induct'
+EQY  7:30:10 [reports/lec] run: Running strategy 'induct' on 'apb_uart.receiver.state'..
+EQY  7:30:10 [reports/lec] run: Proved equivalence of partition 'apb_uart.receiver.parity_bad' using strategy 'induct'
+EQY  7:30:10 [reports/lec] run: Running strategy 'induct' on 'apb_uart.rts_n'..
+EQY  7:30:10 [reports/lec] run: Proved equivalence of partition 'apb_uart.receiver.previous' using strategy 'induct'
+EQY  7:30:10 [reports/lec] run: Proved equivalence of partition 'apb_uart.receiver.parity_sum' using strategy 'induct'
+EQY  7:30:10 [reports/lec] run: Running strategy 'induct' on 'apb_uart.rx_data'..
+EQY  7:30:10 [reports/lec] run: Running strategy 'induct' on 'apb_uart.rx_done'..
+EQY  7:30:10 [reports/lec] run: Proved equivalence of partition 'apb_uart.receiver.state' using strategy 'induct'
+EQY  7:30:10 [reports/lec] run: Proved equivalence of partition 'apb_uart.rts_n' using strategy 'induct'
+EQY  7:30:10 [reports/lec] run: Running strategy 'induct' on 'apb_uart.rx_meta'..
+EQY  7:30:10 [reports/lec] run: Running strategy 'induct' on 'apb_uart.rx_sync'..
+EQY  7:30:10 [reports/lec] run: Proved equivalence of partition 'apb_uart.rx_done' using strategy 'induct'
+EQY  7:30:10 [reports/lec] run: Running strategy 'induct' on 'apb_uart.transmitter.phase'..
+EQY  7:30:10 [reports/lec] run: Proved equivalence of partition 'apb_uart.rx_data' using strategy 'induct'
+EQY  7:30:10 [reports/lec] run: Running strategy 'induct' on 'apb_uart.transmitter.remaining'..
+EQY  7:30:10 [reports/lec] run: Proved equivalence of partition 'apb_uart.rx_meta' using strategy 'induct'
+EQY  7:30:10 [reports/lec] run: Proved equivalence of partition 'apb_uart.rx_sync' using strategy 'induct'
+EQY  7:30:10 [reports/lec] run: Running strategy 'induct' on 'apb_uart.transmitter.shift'..
+EQY  7:30:10 [reports/lec] run: Running strategy 'induct' on 'apb_uart.transmitter.state'..
+EQY  7:30:10 [reports/lec] run: Proved equivalence of partition 'apb_uart.transmitter.phase' using strategy 'induct'
+EQY  7:30:10 [reports/lec] run: Proved equivalence of partition 'apb_uart.transmitter.remaining' using strategy 'induct'
+EQY  7:30:10 [reports/lec] run: Running strategy 'induct' on 'apb_uart.tx'..
+EQY  7:30:11 [reports/lec] run: Running strategy 'induct' on 'apb_uart.tx_data'..
+EQY  7:30:11 [reports/lec] run: Proved equivalence of partition 'apb_uart.transmitter.shift' using strategy 'induct'
+EQY  7:30:11 [reports/lec] run: Proved equivalence of partition 'apb_uart.transmitter.state' using strategy 'induct'
+EQY  7:30:11 [reports/lec] run: Running strategy 'induct' on 'apb_uart.tx_done'..
+EQY  7:30:11 [reports/lec] run: Proved equivalence of partition 'apb_uart.tx_data' using strategy 'induct'
+EQY  7:30:11 [reports/lec] run: Proved equivalence of partition 'apb_uart.tx' using strategy 'induct'
+EQY  7:30:11 [reports/lec] run: Proved equivalence of partition 'apb_uart.tx_done' using strategy 'induct'
+EQY  7:30:11 [reports/lec] run: make -f strategies.mk summary
+EQY  7:30:11 [reports/lec] run: make[1]: Entering directory '/d/DTK/EDABK/TKS_2025_3/APB_UART_G6/reports/lec'
+EQY  7:30:12 [reports/lec] run: make[1]: Leaving directory '/d/DTK/EDABK/TKS_2025_3/APB_UART_G6/reports/lec'
+EQY  7:30:12 [reports/lec] run: make: Leaving directory '/d/DTK/EDABK/TKS_2025_3/APB_UART_G6/reports/lec'
+EQY  7:30:12 [reports/lec] run: finished (returncode=0)
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.tx_done
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.receiver.parity_bad
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.receiver.data
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.receiver.countdown
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.receiver.first_stop_bad
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.receiver.parity_sum
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.receiver.index
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.receiver.state
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.transmitter.state
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.receiver.previous
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.transmitter.shift
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.transmitter.phase
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.transmitter.remaining
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.baud_unit.fraction
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.baud_unit.count
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.cts_sync
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.cts_meta
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.rx_sync
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.rx_meta
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.overrun
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.frame_err
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.parity_err
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.rx_done
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.tx_data
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.rx_data
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.ier
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.baud
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.cfg
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.irq
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.rts_n
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.tx
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.prdata.31
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.prdata.30
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.prdata.29
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.prdata.28
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.prdata.27
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.prdata.26
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.prdata.25
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.prdata.24
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.prdata.23
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.prdata.22
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.prdata.21
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.prdata.20
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.prdata.19
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.prdata.18
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.prdata.17
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.prdata.16
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.prdata.0
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.pslverr
+EQY  7:30:12 [reports/lec] Successfully proved equivalence of partition apb_uart.pready
+EQY  7:30:12 [reports/lec] Successfully proved designs equivalent
+EQY  7:30:12 [reports/lec] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:06 (6)
+EQY  7:30:12 [reports/lec] summary: Elapsed process time unvailable on Windows
+EQY  7:30:12 [reports/lec] DONE (PASS, rc=0)

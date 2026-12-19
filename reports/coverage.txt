@@ -1,0 +1,479 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /tb_apb_uart/dut/baud_unit
+=== Design Unit: work.baud_gen
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         6         6         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_apb_uart/dut/baud_unit
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File rtl/baud_gen.v
+------------------------------------IF Branch------------------------------------
+    7                                     840233     Count coming in to IF
+    7               1                     307353     
+    7               2                     532880     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    10                                    826681     Count coming in to IF
+    10              1                          2     
+    11              1                         12     
+    12              1                      16622     
+    13              1                     810045     
+Branch totals: 4 hits of 4 branches = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      10        10         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_apb_uart/dut/baud_unit --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File rtl/baud_gen.v
+    5               1                      16636     
+    8               1                     840235     
+    9               1                     826681     
+    10              1                          2     
+    10              2                          2     
+    11              1                         12     
+    11              2                         12     
+    12              1                      16622     
+    12              2                      16622     
+    13              1                     810045     
+
+=================================================================================
+=== Instance: /tb_apb_uart/dut/transmitter
+=== Design Unit: work.uart_tx
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        19        18         1    94.73%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_apb_uart/dut/transmitter
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File rtl/uart_tx.v
+------------------------------------IF Branch------------------------------------
+    16                                     33346     Count coming in to IF
+    16              1                          2     
+    17              1                          3     
+    18              1                      33341     
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    18                                     33341     Count coming in to CASE
+    19              1                      20973     
+    20              1                        143     
+    27              1                      12225     
+    34              1                    ***0***     
+Branch totals: 3 hits of 4 branches = 75.00%
+
+------------------------------------IF Branch------------------------------------
+    19                                     20973     Count coming in to IF
+    19              2                         40     
+                                           20933     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    20                                       143     Count coming in to IF
+    20              2                         39     
+                                             104     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    22                                        39     Count coming in to IF
+    22              1                          8     
+    22              2                         31     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    27                                     12225     Count coming in to IF
+    27              2                       6112     
+                                            6113     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    29                                      6112     Count coming in to IF
+    29              1                        382     
+                                            5730     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    30                                       382     Count coming in to IF
+    30              1                         39     
+    31              1                        343     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      31        29         2    93.54%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_apb_uart/dut/transmitter --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File rtl/uart_tx.v
+    8               1                         12     
+    9               1                         12     
+    10              1                         28     
+    12              1                         17     
+    13              1                         12     
+    14              1                        121     
+    15              1                      33346     
+    16              1                          2     
+    16              2                          2     
+    16              3                          2     
+    16              4                          2     
+    16              5                          2     
+    17              1                          3     
+    17              2                          3     
+    17              3                          3     
+    17              4                          3     
+    17              5                          3     
+    19              1                         40     
+    21              1                         39     
+    22              1                         39     
+    23              1                         39     
+    24              1                         39     
+    25              1                         39     
+    28              1                       6112     
+    30              1                         39     
+    30              2                         39     
+    31              1                        343     
+    31              2                        343     
+    31              3                        343     
+    34              1                    ***0***     
+    34              2                    ***0***     
+
+=================================================================================
+=== Instance: /tb_apb_uart/dut/receiver
+=== Design Unit: work.uart_rx
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        22        21         1    95.45%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_apb_uart/dut/receiver
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File rtl/uart_rx.v
+------------------------------------IF Branch------------------------------------
+    15                                     33615     Count coming in to IF
+    15              1                          2     
+    18              1                          3     
+    22              1                      16622     
+                                           16988     All False Count
+Branch totals: 4 hits of 4 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    24                                     16622     Count coming in to IF
+    24              1                       7444     
+    30              1                       8570     
+    31              1                        608     
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    25                                      7444     Count coming in to IF
+    25              1                         62     
+                                            7382     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    33                                       608     Count coming in to CASE
+    34              1                         62     
+    35              1                        417     
+    41              1                         38     
+    42              1                         61     
+    43              1                         30     
+Branch totals: 5 hits of 5 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    34                                        62     Count coming in to IF
+    34              2                    ***0***     
+    34              3                         62     
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    39                                       417     Count coming in to IF
+    39              1                         61     
+                                             356     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    39                                        61     Count coming in to IF
+    39              2                         38     
+    39              3                         23     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    42                                        61     Count coming in to IF
+    42              2                         30     
+    42              3                         31     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      40        40         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_apb_uart/dut/receiver --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File rtl/uart_rx.v
+    9               1                      42488     
+    10              1                        344     
+    11              1                        317     
+    14              1                      33615     
+    16              1                          2     
+    16              2                          2     
+    16              3                          2     
+    16              4                          2     
+    16              5                          2     
+    17              1                          2     
+    17              2                          2     
+    17              3                          2     
+    20              1                          3     
+    20              2                          3     
+    20              3                          3     
+    20              4                          3     
+    20              5                          3     
+    21              1                          3     
+    21              2                          3     
+    21              3                          3     
+    23              1                      16622     
+    27              1                         62     
+    27              2                         62     
+    27              3                         62     
+    27              4                         62     
+    28              1                         62     
+    28              2                         62     
+    28              3                         62     
+    30              1                       8570     
+    32              1                        608     
+    34              1                         62     
+    36              1                        417     
+    37              1                        417     
+    38              1                        417     
+    39              1                         61     
+    41              1                         38     
+    41              2                         38     
+    42              1                         61     
+    42              2                         61     
+    43              1                         30     
+
+=================================================================================
+=== Instance: /tb_apb_uart/dut
+=== Design Unit: work.apb_uart
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        34        34         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_apb_uart/dut
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File rtl/apb_uart.v
+------------------------------------IF Branch------------------------------------
+    17                                       748     Count coming in to IF
+    17              1                          2     
+    18              1                        746     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    24                                       229     Count coming in to IF
+    24              1                        168     
+    24              2                         61     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    25                                       229     Count coming in to IF
+    25              1                        170     
+    25              2                         59     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    36                                      1314     Count coming in to IF
+    36              1                        493     
+                                             821     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    36                                       493     Count coming in to CASE
+    37              1                         47     
+    38              1                        121     
+    39              1                         71     
+    40              1                         88     
+    41              1                        106     
+    42              1                         28     
+    46              1                         30     
+    47              1                          2     
+Branch totals: 8 hits of 8 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    59                                      1515     Count coming in to IF
+    59              1                          2     
+    62              1                          3     
+    65              1                       1510     
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    66                                      1510     Count coming in to IF
+    66              1                         36     
+                                            1474     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    67                                      1510     Count coming in to IF
+    67              1                          9     
+                                            1501     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    68                                      1510     Count coming in to IF
+    68              1                         26     
+                                            1484     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    69                                      1510     Count coming in to IF
+    69              1                         40     
+                                            1470     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    70                                      1510     Count coming in to IF
+    70              1                         60     
+                                            1450     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    71                                      1510     Count coming in to IF
+    71              1                         60     
+    73              1                          1     
+                                            1449     All False Count
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    74                                      1510     Count coming in to IF
+    74              1                         36     
+    74              2                       1474     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      68        68         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_apb_uart/dut --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File rtl/apb_uart.v
+    16              1                        748     
+    17              1                          2     
+    17              2                          2     
+    17              3                          2     
+    17              4                          2     
+    18              1                        746     
+    18              2                        746     
+    18              3                        746     
+    18              4                        746     
+    22              1                        649     
+    23              1                       1101     
+    24              1                        230     
+    29              1                        270     
+    33              1                       1314     
+    34              1                       1314     
+    35              1                       1314     
+    37              1                         47     
+    37              2                         47     
+    38              1                        121     
+    38              2                        121     
+    39              1                         71     
+    39              2                         71     
+    40              1                         88     
+    41              1                        106     
+    41              2                        106     
+    43              1                         28     
+    44              1                         28     
+    46              1                         30     
+    47              1                          2     
+    51              1                        646     
+    52              1                        650     
+    53              1                        647     
+    58              1                       1515     
+    60              1                          2     
+    60              2                          2     
+    60              3                          2     
+    60              4                          2     
+    60              5                          2     
+    61              1                          2     
+    61              2                          2     
+    61              3                          2     
+    61              4                          2     
+    61              5                          2     
+    63              1                          3     
+    63              2                          3     
+    63              3                          3     
+    63              4                          3     
+    63              5                          3     
+    64              1                          3     
+    64              2                          3     
+    64              3                          3     
+    64              4                          3     
+    64              5                          3     
+    66              1                         36     
+    67              1                          9     
+    68              1                         26     
+    69              1                         40     
+    70              1                         60     
+    70              2                         60     
+    70              3                         60     
+    70              4                         60     
+    72              1                         60     
+    72              2                         60     
+    72              3                         60     
+    72              4                         60     
+    73              1                          1     
+    74              1                       1510     
+    77              1                        219     
+
+
+Total Coverage By Instance (filtered view): 98.09%
+

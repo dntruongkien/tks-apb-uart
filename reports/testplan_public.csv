@@ -1,0 +1,21 @@
+﻿test,nhom_DV,yeu_cau_va_diem_kiem,testbench
+P1.1,G1,2: giá trị đầu ra trong và ngay sau reset,public-tests/tb/tests/t_p1_1.sv
+P1.2,G1,4: giá trị reset của mọi thanh ghi,public-tests/tb/tests/t_p1_2.sv
+P1.3,G1,"5.1: ghi theo byte lane pstrb cho TXDATA, CFG, BAUD, IER; pstrb = 0000 không đổi thanh ghi, không lỗi",public-tests/tb/tests/t_p1_3.sv
+P2.1,G2,5.2 E1: địa chỉ ngoài bảng và địa chỉ không căn 4 byte,public-tests/tb/tests/t_p2_1.sv
+P2.2,G2,5.2 E3: ghi TXDATA hoặc CTRL.start_tx khi tx_done = 0,public-tests/tb/tests/t_p2_2.sv
+P2.3,G2,5.2 E5: ghi BAUD mà giá trị sau khi ghi có div_int = 0,public-tests/tb/tests/t_p2_3.sv
+P3.1,G3,"6.1, 4.3: bộ phát ở 115 200 baud, khung 8N1 và 8E1, 3 mẫu dữ liệu mỗi khung",public-tests/tb/tests/t_p3_1.sv
+P3.2,G3,6.3: thời điểm tx_done với 1 và 2 stop bit,public-tests/tb/tests/t_p3_2.sv
+P3.3,G3,6.3: cts_n lên 1 giữa khung thì khung vẫn phát hết; cts_n = 1 trước khi phát thì bộ phát chờ,public-tests/tb/tests/t_p3_3.sv
+P3.4,G3,6.5: soft_rst giữa khung đang phát,public-tests/tb/tests/t_p3_4.sv
+P4.1,G4,"6.2: bộ thu ở 115 200 baud, δ = 0, 8 khung với dạng khung chọn ngẫu nhiên",public-tests/tb/tests/t_p4_1.sv
+P4.2,G4,"6.2: xung thấp 0,30 và 0,39 bit trên đường nghỉ không tạo khung",public-tests/tb/tests/t_p4_2.sv
+P4.3,G4,6.2: cờ parity_err với parity chẵn và lẻ; dữ liệu vẫn vào RXDATA,public-tests/tb/tests/t_p4_3.sv
+P4.4,G4,6.2: cờ frame_err khi stop bit bằng 0,public-tests/tb/tests/t_p4_4.sv
+P4.5,G4,"4.5, 6.2: đọc RXDATA xoá rx_done, parity_err, frame_err, overrun từ chu kỳ sau",public-tests/tb/tests/t_p4_5.sv
+P5.1,G5,6.2: overrun khi khung thứ hai tới lúc rx_done = 1,public-tests/tb/tests/t_p5_1.sv
+P5.2,G5,6.4: rts_n theo rx_dis và rx_done; về 0 sau khi đọc RXDATA,public-tests/tb/tests/t_p5_2.sv
+P6.1,G6,7: ngắt tx_done_ie,public-tests/tb/tests/t_p6_1.sv
+P6.2,G6,"6.5: soft_rst đưa CFG, BAUD, IER, TXDATA về reset; tx = 1, rts_n = 1",public-tests/tb/tests/t_p6_2.sv
+P7.1,G7,"1, 6: song công 100 ký tự mỗi chiều ở 115 200 baud 8N1",public-tests/tb/tests/t_p7_1.sv

@@ -1,0 +1,7 @@
+suite,representative_test,annotated_module_paths,annotated_timing_checks,interconnect_records,constant_net_messages,negative_delay_messages,transcript
+sdf_typ,P1.1,3483,1008,2280,17,0,reports/course/sdf_typ_seed1_starter/P1.1/sim.log
+sdf_max,P1.1,3483,1008,2280,17,0,reports/course/sdf_max_seed1_starter/P1.1/sim.log
+sdf_min,P1.1,3468,1008,2280,17,0,reports/course/sdf_min_seed1_starter/P1.1/sim.log
+wrapper_sdf_typ,W1,4654,1566,2745,17,0,reports/course/wrapper_sdf_typ_seed1_starter/W1/sim.log
+wrapper_sdf_max,W1,4654,1566,2745,17,0,reports/course/wrapper_sdf_max_seed1_starter/W1/sim.log
+wrapper_sdf_min,W1,4649,1566,2745,17,0,reports/course/wrapper_sdf_min_seed1_starter/W1/sim.log
