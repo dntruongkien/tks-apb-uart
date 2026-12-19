@@ -1,0 +1,59 @@
+[gold]
+read_verilog rtl/apb_uart.v rtl/baud_gen.v rtl/uart_tx.v rtl/uart_rx.v
+prep -top apb_uart -flatten
+
+[gate]
+read_verilog reports/cell_models.v reports/mapped.v
+prep -top apb_uart -flatten
+
+[match *]
+nodefault
+gold-match pclk
+gold-match presetn
+gold-match psel
+gold-match penable
+gold-match pwrite
+gold-match paddr
+gold-match pstrb
+gold-match pwdata
+gold-match rx
+gold-match cts_n
+gold-match pready
+gold-match pslverr
+gold-match prdata
+gold-match tx
+gold-match rts_n
+gold-match irq
+gold-match cfg
+gold-match baud
+gold-match ier
+gold-match rx_data
+gold-match tx_data
+gold-match rx_done
+gold-match parity_err
+gold-match frame_err
+gold-match overrun
+gold-match rx_meta
+gold-match rx_sync
+gold-match cts_meta
+gold-match cts_sync
+gold-match baud_unit.count
+gold-match baud_unit.fraction
+gold-match transmitter.remaining
+gold-match transmitter.phase
+gold-match transmitter.shift
+gold-match receiver.previous
+gold-match transmitter.state
+gold-match receiver.state
+gold-match receiver.index
+gold-match receiver.parity_sum
+gold-match receiver.first_stop_bad
+gold-match receiver.countdown
+gold-match receiver.data
+gold-match receiver.parity_bad
+
+[strategy induct]
+use sat
+depth 8
+
+
